@@ -42,9 +42,9 @@ lire(a)
 ecrire("Donner la valeur de b : ")
 lire(b)
 
-temp ← a
-a ← b
-b ← temp
+temp <-- a
+a <-- b
+b <-- temp
 
 ecrire("Après échange : a = ", a, " , b = ", b)
 FIN
